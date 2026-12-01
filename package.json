@@ -1,0 +1,18 @@
+{
+  "name": "shorekeeper-desktop",
+  "version": "1.0.0",
+  "description": "Shorekeeper desktop companion: VRM overlay + screen vision, no Warudo",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node tests/test_posecore.mjs && node tests/test_clipcore.mjs && node tests/test_framing.mjs && node tests/test_winplan.mjs && node tests/test_wink.mjs && node tests/test_main.cjs normal && node tests/test_main.cjs enoent && node tests/test_main.cjs sleep"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.3.0",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shorekeeper</title>
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data: ws://127.0.0.1:*; media-src blob: data:; worker-src blob:">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "/node_modules/three/build/three.module.js",
+  "three/addons/": "/node_modules/three/examples/jsm/",
+  "three/examples/jsm/": "/node_modules/three/examples/jsm/",
+  "@pixiv/three-vrm": "/node_modules/@pixiv/three-vrm/lib/three-vrm.module.js"
+} }
+</script>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+
+  <div id="loading" class="interactive">Waking Shorekeeper…<div id="loadbar"><i></i></div></div>
+  <div id="banner" class="interactive" hidden></div>
+  <div id="seeing" hidden>👁 looking at your screen…</div>
+
+  <div id="bubble" hidden></div>
+
+  <div id="history" class="interactive" hidden></div>
+
+  <div id="bar" class="interactive">
+    <div id="status">Aligning frequencies…</div>
+    <div id="row">
+      <input id="input" type="text" placeholder="Type to Shorekeeper… (Enter to send)" autocomplete="off" spellcheck="false">
+      <button id="btn-phone" title="Talk from your phone (QR code)">📱</button>
+      <button id="btn-look"  title="Look at my screen now">👁</button>
+      <button id="btn-watch" title="Let her watch my screen and comment on her own">🔭</button>
+      <button id="btn-hist"  title="Conversation history">💬</button>
+      <button id="btn-set"   title="Settings">⚙</button>
+    </div>
+  </div>
+
+  <div id="phone" class="interactive" hidden>
+    <h3>Talk from your phone</h3>
+    <p>Phone on the same Wi-Fi → scan this with the camera. Then tap the 🎙 on your phone's keyboard to speak; her voice plays here.</p>
+    <canvas id="phone-qr"></canvas>
+    <div id="phone-url"></div>
+    <div class="actions"><button id="phone-reset" title="Old phone links stop working">New link</button><button id="phone-close">Close</button></div>
+  </div>
+
+  <div id="settings" class="interactive" hidden>
+    <h3>Her brain and voice</h3>
+    <p class="hint">Cloud services are used first. If a key is missing, rejected or out of credit, she falls back to your Colab link.</p>
+
+    <fieldset>
+      <legend>Brain (LLM)</legend>
+      <label>Service
+        <select id="llm-provider">
+          <option value="">Off: use Colab</option>
+          <option value="openai">OpenAI</option>
+          <option value="anthropic">Claude (Anthropic)</option>
+          <option value="gemini">Google Gemini</option>
+          <option value="openrouter">OpenRouter</option>
+          <option value="custom">Other (OpenAI-compatible)</option>
+        </select>
+      </label>
+      <div id="llm-fields">
+        <label id="llm-base-row">API base URL<input id="llm-base" placeholder="https://api.example.com/v1" spellcheck="false"></label>
+        <label>API key <button type="button" class="link" id="llm-forget" hidden>forget saved key</button>
+          <input id="llm-key" type="password" autocomplete="off" spellcheck="false"></label>
+        <label>Model<input id="llm-model" spellcheck="false"></label>
+      </div>
+      <div class="result" id="res-llm"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Voice (TTS)</legend>
+      <label>Service
+        <select id="tts-provider">
+          <option value="">Off: use Colab (CosyVoice)</option>
+          <option value="elevenlabs">ElevenLabs</option>
+          <option value="fishaudio">Fish Audio</option>
+          <option value="inworld">Inworld AI</option>
+        </select>
+      </label>
+      <div id="tts-fields">
+        <label>API key <button type="button" class="link" id="tts-forget" hidden>forget saved key</button>
+          <input id="tts-key" type="password" autocomplete="off" spellcheck="false"></label>
+        <label>Voice ID<input id="tts-voice" spellcheck="false"></label>
+        <label>Model <small>(optional)</small><input id="tts-model" spellcheck="false"></label>
+      </div>
+      <div class="result" id="res-tts"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Colab / ngrok (fallback)</legend>
+      <label>Colab / ngrok URL<input id="set-url" placeholder="https://xxxx.ngrok-free.app" spellcheck="false"></label>
+      <label>API key <small>(only if you set an API_KEY secret in Colab)</small> <button type="button" class="link" id="set-forget" hidden>forget</button>
+        <input id="set-key" type="password" placeholder="leave empty if none" autocomplete="off"></label>
+      <div class="result" id="res-colab"></div>
+    </fieldset>
+
+    <div class="actions"><button id="set-save">Save &amp; test</button><button id="set-cancel">Close</button></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

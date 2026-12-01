@@ -1,0 +1,11 @@
+# Core (you already have most of these from the old script)
+requests
+numpy
+pillow
+pyperclip
+websockets>=12
+mss                    # screen capture
+ddgs                   # web search (successor of duckduckgo_search; the old name still works as a fallback)
+
+# Optional: local OCR, used as a fallback when the Colab vision model is not loaded
+# rapidocr-onnxruntime

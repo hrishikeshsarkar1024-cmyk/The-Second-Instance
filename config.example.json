@@ -1,0 +1,17 @@
+{
+  "colab_api_url": "",
+  "api_key": "",
+  "vrm_path": "avatar/My_Shorekeeper_2.vrm",
+  "autostart_backend": true,
+  "python_cmd": "python",
+  "window": { "width": 440, "sleep_height": 480, "hide_from_capture": true, "always_on_top": true },
+  "gaze_mode": "camera",
+  "sleep": { "enabled": true, "start": "23:00", "end": "06:30", "idle_s": 120 },
+  "open_apps": { "turn_around": true, "turn_back_s": 3 },
+  "vision": {
+    "enabled": true,
+    "auto_detect": true,
+    "monitor": "cursor",
+    "watch": { "enabled": false, "poll_s": 8, "min_gap_s": 90, "change_threshold": 0.08 }
+  }
+}

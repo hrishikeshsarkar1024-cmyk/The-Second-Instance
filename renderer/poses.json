@@ -1,0 +1,634 @@
+{
+ "_doc": "Euler XYZ radians on VRM *normalized* bones (0 = T-pose). Left side is +X, model faces +Z. Gestures are keyframes (t = fraction of duration, smoothstep between them); a bone missing from a key falls back to the base pose. hipsY is added to the hips height. Arm values were solved against the real skeleton (see tools/pose_check.py).",
+ "base": {
+  "leftUpperArm": [
+   0.0,
+   0.0,
+   -1.25
+  ],
+  "rightUpperArm": [
+   0.0,
+   0.0,
+   1.25
+  ],
+  "leftLowerArm": [
+   0.0,
+   -0.2,
+   0.0
+  ],
+  "rightLowerArm": [
+   0.0,
+   0.2,
+   0.0
+  ],
+  "leftHand": [
+   0,
+   0,
+   -0.05
+  ],
+  "rightHand": [
+   0,
+   0,
+   0.05
+  ],
+  "leftShoulder": [
+   0,
+   0,
+   -0.04
+  ],
+  "rightShoulder": [
+   0,
+   0,
+   0.04
+  ]
+ },
+ "fingers_relaxed": {
+  "leftIndexProximal": [
+   0,
+   0,
+   -0.25
+  ],
+  "leftIndexIntermediate": [
+   0,
+   0,
+   -0.35
+  ],
+  "leftIndexDistal": [
+   0,
+   0,
+   -0.2
+  ],
+  "leftMiddleProximal": [
+   0,
+   0,
+   -0.3
+  ],
+  "leftMiddleIntermediate": [
+   0,
+   0,
+   -0.4
+  ],
+  "leftMiddleDistal": [
+   0,
+   0,
+   -0.2
+  ],
+  "leftRingProximal": [
+   0,
+   0,
+   -0.35
+  ],
+  "leftRingIntermediate": [
+   0,
+   0,
+   -0.4
+  ],
+  "leftRingDistal": [
+   0,
+   0,
+   -0.2
+  ],
+  "leftLittleProximal": [
+   0,
+   0,
+   -0.4
+  ],
+  "leftLittleIntermediate": [
+   0,
+   0,
+   -0.4
+  ],
+  "leftLittleDistal": [
+   0,
+   0,
+   -0.2
+  ],
+  "rightIndexProximal": [
+   0,
+   0,
+   0.25
+  ],
+  "rightIndexIntermediate": [
+   0,
+   0,
+   0.35
+  ],
+  "rightIndexDistal": [
+   0,
+   0,
+   0.2
+  ],
+  "rightMiddleProximal": [
+   0,
+   0,
+   0.3
+  ],
+  "rightMiddleIntermediate": [
+   0,
+   0,
+   0.4
+  ],
+  "rightMiddleDistal": [
+   0,
+   0,
+   0.2
+  ],
+  "rightRingProximal": [
+   0,
+   0,
+   0.35
+  ],
+  "rightRingIntermediate": [
+   0,
+   0,
+   0.4
+  ],
+  "rightRingDistal": [
+   0,
+   0,
+   0.2
+  ],
+  "rightLittleProximal": [
+   0,
+   0,
+   0.4
+  ],
+  "rightLittleIntermediate": [
+   0,
+   0,
+   0.4
+  ],
+  "rightLittleDistal": [
+   0,
+   0,
+   0.2
+  ]
+ },
+ "postures": {
+  "stand": {
+   "hipsY": 0.0,
+   "bones": {}
+  },
+  "sit": {
+   "hipsY": -0.314,
+   "bones": {
+    "leftUpperLeg": [
+     -1.45,
+     0,
+     -0.06
+    ],
+    "rightUpperLeg": [
+     -1.45,
+     0,
+     0.06
+    ],
+    "leftLowerLeg": [
+     1.5,
+     0,
+     0
+    ],
+    "rightLowerLeg": [
+     1.5,
+     0,
+     0
+    ],
+    "leftFoot": [
+     -0.05,
+     0,
+     0
+    ],
+    "rightFoot": [
+     -0.05,
+     0,
+     0
+    ],
+    "leftUpperArm": [
+     -0.35,
+     -0.07,
+     -1.26
+    ],
+    "rightUpperArm": [
+     -0.35,
+     0.06,
+     1.27
+    ],
+    "leftLowerArm": [
+     0,
+     -0.72,
+     -0.16
+    ],
+    "rightLowerArm": [
+     0,
+     0.72,
+     0.16
+    ],
+    "spine": [
+     0.04,
+     0,
+     0
+    ]
+   }
+  },
+  "rest": {
+   "hipsY": -0.314,
+   "bones": {
+    "leftUpperLeg": [
+     -1.45,
+     0,
+     -0.06
+    ],
+    "rightUpperLeg": [
+     -1.45,
+     0,
+     0.06
+    ],
+    "leftLowerLeg": [
+     1.5,
+     0,
+     0
+    ],
+    "rightLowerLeg": [
+     1.5,
+     0,
+     0
+    ],
+    "leftFoot": [
+     -0.05,
+     0,
+     0
+    ],
+    "rightFoot": [
+     -0.05,
+     0,
+     0
+    ],
+    "leftUpperArm": [
+     -0.35,
+     -0.07,
+     -1.26
+    ],
+    "rightUpperArm": [
+     -0.35,
+     0.06,
+     1.27
+    ],
+    "leftLowerArm": [
+     0,
+     -0.72,
+     -0.16
+    ],
+    "rightLowerArm": [
+     0,
+     0.72,
+     0.16
+    ],
+    "spine": [
+     0.1,
+     0,
+     0.05
+    ],
+    "chest": [
+     0.06,
+     0,
+     0.03
+    ],
+    "neck": [
+     0.05,
+     0,
+     0.12
+    ],
+    "head": [
+     0.08,
+     0,
+     0.12
+    ]
+   }
+  }
+ },
+ "gestures": {
+  "wave": {
+   "duration": 3.4,
+   "in": 0.45,
+   "out": 0.6,
+   "keys": [
+    {
+     "t": 0,
+     "bones": {
+      "rightUpperArm": [
+       0,
+       0,
+       -0.5
+      ],
+      "rightLowerArm": [
+       0,
+       0,
+       -1.2
+      ],
+      "rightHand": [
+       0,
+       0,
+       0
+      ],
+      "rightShoulder": [
+       0,
+       0,
+       -0.1
+      ],
+      "head": [
+       0,
+       -0.12,
+       0.06
+      ],
+      "spine": [
+       0,
+       -0.05,
+       0.03
+      ]
+     }
+    }
+   ],
+   "osc": [
+    {
+     "bone": "rightLowerArm",
+     "axis": 2,
+     "amp": 0.28,
+     "hz": 2.6
+    },
+    {
+     "bone": "rightHand",
+     "axis": 2,
+     "amp": 0.25,
+     "hz": 2.6
+    }
+   ]
+  },
+  "hug": {
+   "duration": 4.0,
+   "in": 0.6,
+   "out": 0.9,
+   "keys": [
+    {
+     "t": 0,
+     "bones": {
+      "leftUpperArm": [
+       0.01,
+       -0.77,
+       -0.13
+      ],
+      "rightUpperArm": [
+       0.01,
+       0.77,
+       0.13
+      ],
+      "leftLowerArm": [
+       0,
+       -0.16,
+       0
+      ],
+      "rightLowerArm": [
+       0,
+       0.16,
+       0
+      ],
+      "head": [
+       0.06,
+       0,
+       0.08
+      ]
+     }
+    },
+    {
+     "t": 0.4,
+     "bones": {
+      "leftUpperArm": [
+       0.08,
+       -0.98,
+       -0.22
+      ],
+      "rightUpperArm": [
+       0.08,
+       0.98,
+       0.22
+      ],
+      "leftLowerArm": [
+       0,
+       -0.88,
+       -0.05
+      ],
+      "rightLowerArm": [
+       0,
+       0.88,
+       0.05
+      ],
+      "head": [
+       0.12,
+       0,
+       0.1
+      ],
+      "spine": [
+       0.06,
+       0,
+       0
+      ],
+      "chest": [
+       0.05,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "t": 1,
+     "bones": {
+      "leftUpperArm": [
+       0.08,
+       -0.98,
+       -0.22
+      ],
+      "rightUpperArm": [
+       0.08,
+       0.98,
+       0.22
+      ],
+      "leftLowerArm": [
+       0,
+       -0.88,
+       -0.05
+      ],
+      "rightLowerArm": [
+       0,
+       0.88,
+       0.05
+      ],
+      "head": [
+       0.12,
+       0,
+       0.1
+      ],
+      "spine": [
+       0.06,
+       0,
+       0
+      ],
+      "chest": [
+       0.05,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "osc": [
+    {
+     "bone": "chest",
+     "axis": 0,
+     "amp": 0.02,
+     "hz": 0.6
+    }
+   ]
+  },
+  "kiss": {
+   "duration": 3.2,
+   "in": 0.5,
+   "out": 0.6,
+   "keys": [
+    {
+     "t": 0,
+     "bones": {
+      "rightUpperArm": [
+       -0.32,
+       0.71,
+       0.42
+      ],
+      "rightLowerArm": [
+       0,
+       1.92,
+       -0.25
+      ],
+      "rightHand": [
+       0,
+       0,
+       0
+      ],
+      "head": [
+       0.05,
+       0.1,
+       -0.1
+      ],
+      "spine": [
+       0,
+       0.05,
+       -0.04
+      ]
+     }
+    },
+    {
+     "t": 0.4,
+     "bones": {
+      "rightUpperArm": [
+       -0.32,
+       0.71,
+       0.42
+      ],
+      "rightLowerArm": [
+       0,
+       1.92,
+       -0.25
+      ],
+      "rightHand": [
+       0,
+       0,
+       0
+      ],
+      "head": [
+       0.05,
+       0.1,
+       -0.1
+      ],
+      "spine": [
+       0,
+       0.05,
+       -0.04
+      ]
+     }
+    },
+    {
+     "t": 0.7,
+     "bones": {
+      "rightUpperArm": [
+       -0.33,
+       1.04,
+       0.07
+      ],
+      "rightLowerArm": [
+       0,
+       0.41,
+       -0.12
+      ],
+      "rightHand": [
+       0,
+       0,
+       0.2
+      ],
+      "head": [
+       -0.03,
+       0.12,
+       -0.12
+      ],
+      "spine": [
+       -0.02,
+       0.08,
+       -0.04
+      ]
+     }
+    },
+    {
+     "t": 1,
+     "bones": {
+      "rightUpperArm": [
+       -0.33,
+       1.04,
+       0.07
+      ],
+      "rightLowerArm": [
+       0,
+       0.41,
+       -0.12
+      ],
+      "rightHand": [
+       0,
+       0,
+       0.2
+      ],
+      "head": [
+       -0.03,
+       0.12,
+       -0.12
+      ],
+      "spine": [
+       -0.02,
+       0.08,
+       -0.04
+      ]
+     }
+    }
+   ],
+   "osc": []
+  },
+  "nod": {
+   "duration": 1.3,
+   "in": 0.2,
+   "out": 0.3,
+   "keys": [],
+   "osc": [
+    {
+     "bone": "head",
+     "axis": 0,
+     "amp": 0.16,
+     "hz": 1.8,
+     "bias": 0.1
+    }
+   ]
+  }
+ }
+}
